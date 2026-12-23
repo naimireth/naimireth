@@ -1,20 +1,21 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2E86C1&width=435&lines=Software+Developer;Data+%26+AI+Developer;TSU+en+Inform%C3%A1tica" alt="Typing SVG" />
 
-  <p>
-    <b>Técnico Superior Universitario en Informática</b> | Especialización en <b>Inteligencia Artificial y Machine Learning</b>
-  </p>
+<p>
+  <b>Técnico Superior Universitario en Informática</b> |
+  <b>Especialización en Inteligencia Artificial y Machine Learning · 1.250 horas</b>
+</p>
 
   <p>
     <a href="#-proyectos-recientes">Proyectos</a> •
     <a href="#-stack-tecnol%C3%B3gico">Habilidades</a> •
-    <a href="https://linkedin.com/in/tu-usuario" target="_blank">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/naimireth-castrillo/" target="_blank">LinkedIn</a>
   </p>
 
-  <p>
-    <img src="https://img.shields.io/badge/Bootcamp-Inteligencia_Artificial-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
-    <img src="https://img.shields.io/badge/Grado-TSU_Inform%C3%A1tica-007ACC?style=for-the-badge&logo=academic-pages&logoColor=white" />
-  </p>
+<p>
+  <img src="https://img.shields.io/badge/Bootcamp-Inteligencia_Artificial-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/T%C3%ADtulo-T%C3%A9cnico_Superior_Universitario_en_Inform%C3%A1tica-007ACC?style=for-the-badge&logo=academic-pages&logoColor=white" />
+</p>
 </div>
 
 <p align="center">
